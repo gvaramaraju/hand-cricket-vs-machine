@@ -1,0 +1,12 @@
+.venv/
+.env
+logs/
+__pycache__/
+*.pyc
+
+# Real photos of an actual person's hand, unused by current code -- not for public push.
+assets/computer_hands_photo/
+assets/computer_hands_photo_resized/
+
+# Unused duplicate of models/hand_landmarker.task from an earlier debugging test.
+models/hand_landmarker_v1.task
